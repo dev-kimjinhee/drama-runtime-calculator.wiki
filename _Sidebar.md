@@ -1,3 +1,5 @@
+## core 프로젝트 가이드
+
 * [홈](https://github.com/dev-jinheekim/drama/wiki)
 * [설치방법](https://github.com/dev-jinheekim/drama/wiki/Install)
 * [구조](https://github.com/dev-jinheekim/drama/wiki/Structure)
